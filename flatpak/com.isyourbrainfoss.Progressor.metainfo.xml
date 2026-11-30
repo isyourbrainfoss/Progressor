@@ -16,6 +16,23 @@
     <name>isyourbrainfoss</name>
   </developer>
   <content_rating type="oars-1.1"/>
+  <screenshots>
+    <screenshot type="default">
+      <image>https://isyourbrainfoss.github.io/Progressor/images/peak-done.jpg</image>
+      <caption>Peak test, finished</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://isyourbrainfoss.github.io/Progressor/images/follow-curve.jpg</image>
+      <caption>Follow-the-curve protocol</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://isyourbrainfoss.github.io/Progressor/images/repeaters.jpg</image>
+      <caption>Repeaters</caption>
+    </screenshot>
+  </screenshots>
+  <releases>
+    <release version="0.2.1" date="2026-11-16"/>
+  </releases>
   <supports>
     <control>pointing</control>
     <control>keyboard</control>
